@@ -1,5 +1,5 @@
 ### Welcome to the AirBnB clone Wiki!
   #### API Documentation
-  * Database Schema
+       Database Schema
   * Feature List
   * Redux Store Shape
