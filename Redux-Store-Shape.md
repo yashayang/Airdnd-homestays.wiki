@@ -36,7 +36,7 @@ store = {
       },
       ReviewImages: [imagesData],
     },
-  },
+   },
   },
 };
 
